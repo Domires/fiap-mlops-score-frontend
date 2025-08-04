@@ -13,7 +13,7 @@ st.set_page_config(
     page_title="Análise de Score de Crédito - DEMO",
     page_icon="💳",
     layout="wide",
-    initial_sidebar_state="expanded"
+    initial_sidebar_state="collapsed"
 )
 
 def simulate_api_call(payload):
@@ -166,51 +166,51 @@ st.info("🎭 **MODO DEMONSTRAÇÃO** - Esta versão funciona sem API externa pa
 
 # Descrição
 st.markdown("""
-## 🎯 Sistema de Classificação de Score de Crédito
+## Sistema de Classificação de Score de Crédito
 
 Este sistema utiliza **Machine Learning** para classificar o perfil creditício em três categorias:
 - 🟢 **Good**: Excelente perfil creditício
 - 🟡 **Standard**: Perfil creditício equilibrado  
 - 🔴 **Poor**: Perfil creditício que requer atenção
 
-### 📋 Preencha as informações abaixo para análise
+### Preencha as informações abaixo para análise
 """)
 
-# Sidebar
-with st.sidebar:
-    st.header("🎭 Modo Demo")
-    st.success("""
-    **Esta é uma demonstração:**
-    - Funciona sem API externa
-    - Usa modelo simulado
-    - Teste todas as funcionalidades
-    - Interface 100% funcional
-    """)
-    
-    st.header("ℹ️ Sobre a Análise")
-    st.info("""
-    **Como funciona:**
-    1. Preencha seus dados financeiros
-    2. Clique em 'Realizar Classificação'
-    3. Receba sua análise de score detalhada
-    
-    **Segurança:**
-    - Seus dados são processados de forma segura
-    - Nenhuma informação é armazenada
-    - Análise em tempo real
-    """)
-    
-    st.header("💡 Dicas")
-    st.success("""
-    **Para melhorar seu score:**
-    - Mantenha renda estável
-    - Use crédito com moderação
-    - Quite dívidas em dia
-    - Evite muitos cartões
-    """)
+# Sidebar removida conforme solicitado
+# with st.sidebar:
+#     st.header("🎭 Modo Demo")
+#     st.success("""
+#     **Esta é uma demonstração:**
+#     - Funciona sem API externa
+#     - Usa modelo simulado
+#     - Teste todas as funcionalidades
+#     - Interface 100% funcional
+#     """)
+#     
+#     st.header("ℹ️ Sobre a Análise")
+#     st.info("""
+#     **Como funciona:**
+#     1. Preencha seus dados financeiros
+#     2. Clique em 'Realizar Classificação'
+#     3. Receba sua análise de score detalhada
+#     
+#     **Segurança:**
+#     - Seus dados são processados de forma segura
+#     - Nenhuma informação é armazenada
+#     - Análise em tempo real
+#     """)
+#     
+#     st.header("💡 Dicas")
+#     st.success("""
+#     **Para melhorar seu score:**
+#     - Mantenha renda estável
+#     - Use crédito com moderação
+#     - Quite dívidas em dia
+#     - Evite muitos cartões
+#     """)
 
 # Formulário
-st.subheader("👤 Informações Pessoais")
+st.subheader("Informações Pessoais")
 
 col1, col2 = st.columns(2)
 
@@ -369,8 +369,8 @@ st.markdown("---")
 col1, col2, col3 = st.columns([1, 2, 1])
 
 with col2:
-    if st.button("🚀 Realizar Classificação (DEMO)", type="primary", use_container_width=True):
-        with st.spinner("🔄 Analisando seu perfil de crédito..."):
+    if st.button("Realizar Classificação (DEMO)", type="primary", use_container_width=True):
+        with st.spinner("Analisando seu perfil de crédito..."):
             # Simular delay da API
             import time
             time.sleep(1)
@@ -400,7 +400,7 @@ with st.expander("📊 Entenda os Fatores de Análise"):
         with col1:
             st.progress(importance, text=f"{factor}: {importance*100:.0f}%")
         with col2:
-            st.metric("", f"{importance*100:.0f}%")
+            st.metric("Percentual", f"{importance*100:.0f}%", label_visibility="hidden")
 
 # Rodapé
 st.markdown("---")

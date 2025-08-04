@@ -172,7 +172,7 @@ st.set_page_config(
     page_title="Análise de Score de Crédito",
     page_icon="💳",
     layout="wide",
-    initial_sidebar_state="expanded"
+    initial_sidebar_state="collapsed"
 )
 
 # Título principal
@@ -191,29 +191,29 @@ Este sistema utiliza **Machine Learning** para classificar o perfil creditício 
 ### 📋 Preencha as informações abaixo para análise
 """)
 
-# Sidebar com informações
-with st.sidebar:
-    st.header("ℹ️ Sobre a Análise")
-    st.info("""
-    **Como funciona:**
-    1. Preencha seus dados financeiros
-    2. Clique em 'Realizar Classificação'
-    3. Receba sua análise de score detalhada
-    
-    **Segurança:**
-    - Seus dados são processados de forma segura
-    - Nenhuma informação é armazenada
-    - Análise em tempo real
-    """)
-    
-    st.header("💡 Dicas")
-    st.success("""
-    **Para melhorar seu score:**
-    - Mantenha renda estável
-    - Use crédito com moderação
-    - Quite dívidas em dia
-    - Evite muitos cartões
-    """)
+# Sidebar removida conforme solicitado
+# with st.sidebar:
+#     st.header("ℹ️ Sobre a Análise")
+#     st.info("""
+#     **Como funciona:**
+#     1. Preencha seus dados financeiros
+#     2. Clique em 'Realizar Classificação'
+#     3. Receba sua análise de score detalhada
+#     
+#     **Segurança:**
+#     - Seus dados são processados de forma segura
+#     - Nenhuma informação é armazenada
+#     - Análise em tempo real
+#     """)
+#     
+#     st.header("💡 Dicas")
+#     st.success("""
+#     **Para melhorar seu score:**
+#     - Mantenha renda estável
+#     - Use crédito com moderação
+#     - Quite dívidas em dia
+#     - Evite muitos cartões
+#     """)
 
 # Formulário principal
 st.subheader("👤 Informações Pessoais")
