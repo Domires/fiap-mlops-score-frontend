@@ -1,5 +1,7 @@
 # 💳 Frontend - Sistema de Análise de Score de Crédito
 
+![Frontend - Sistema de Análise de Score de Crédito](frontend-print.png)
+
 ## 🎯 Visão Geral
 
 Interface web desenvolvida em **Streamlit** para o sistema de classificação de score de crédito. Permite que usuários insiram suas informações financeiras e recebam análises detalhadas do seu perfil creditício.
